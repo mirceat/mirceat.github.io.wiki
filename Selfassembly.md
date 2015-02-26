@@ -1,0 +1,1 @@
+[Wiki](http://self-assembly.net/wiki/index.php?title=Software_self-assembly)
