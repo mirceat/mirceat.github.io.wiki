@@ -28,6 +28,8 @@ Stanford Dependency Parser
 
 Hadamard
 
+DKPro
+
 # ShareLatex
 
 hosted
