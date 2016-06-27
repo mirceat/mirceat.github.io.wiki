@@ -32,6 +32,8 @@ Word2Vec
 
 Stanford Dependency Parser
 
+Enju
+
 Hadamard
 
 DKPro
