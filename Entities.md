@@ -14,6 +14,8 @@ Organizations
 
 People
 
+Text Span
+
 Time
 
 Tweets
