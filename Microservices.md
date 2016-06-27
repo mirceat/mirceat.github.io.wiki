@@ -56,5 +56,11 @@ Input: file name
 
 Output: metainformation, text
 
+# Twitter
+
+Twitter4J
+
+Allan Ritter NER
+
 # UIMA
 
