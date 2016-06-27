@@ -12,6 +12,8 @@ MySQL
 
 CouchDB
 
+Redis
+
 # Referencer
 
 Input: Book or article title
