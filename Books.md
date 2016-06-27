@@ -1,3 +1,11 @@
+# Complexity Theory
+
+Signals and Boundaries: Building Blocks for Complex Adaptive Systems
+
+Think Complexity: Complexity Science and Computational Modeling
+
+Complexity: A Very Short Introduction
+
 # Domain Driven Design
 
 Domain-Driven Design Reference: Definitions and Pattern Summaries
@@ -53,3 +61,5 @@ Theory and Applications of Ofdm and Cdma: Wideband Wireless Communications
 Applications of Walsh & Related Functions
 
 # Other
+
+API Architecture: The Big Picture for Building APIs
