@@ -30,6 +30,8 @@ SICK Corpus
 
 Word2Vec
 
+DeepLearning4J
+
 Stanford Dependency Parser
 
 Enju
