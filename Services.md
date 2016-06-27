@@ -2,6 +2,8 @@ Delicious
 
 FaceBook
 
+FrameNet
+
 GTDB
 
 GoodReads
@@ -27,5 +29,7 @@ Trello
 Twitter
 
 Wikipedia
+
+WordNet
 
 YouTube
