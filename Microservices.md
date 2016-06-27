@@ -24,6 +24,8 @@ Output: Latex formated reference
 
 Based on scholar.py
 
+# Ruta
+
 # Semantic Sentence Similarity
 
 Experiments with sentence level compositional semantics.
@@ -53,3 +55,6 @@ on-premise
 Input: file name
 
 Output: metainformation, text
+
+# UIMA
+
