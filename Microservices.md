@@ -26,6 +26,8 @@ Based on scholar.py
 
 # Semantic Sentence Similarity
 
+Experiments with sentence level compositional semantics.
+
 SICK Corpus
 
 Word2Vec
