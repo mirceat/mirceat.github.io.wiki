@@ -1,5 +1,9 @@
 Books
 
+Bookmark (Delicious)
+
+Category (Delicious)
+
 Email 
 
 Events
