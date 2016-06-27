@@ -33,3 +33,7 @@ hosted
 on-premise
 
 # Tika
+
+Input: file name
+
+Output: metainformation, text
