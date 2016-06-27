@@ -8,9 +8,13 @@ MySQL
 
 CouchDB
 
-# ReferenceCreator
+# Referencer
 
-Scholar.py
+Input: Book or article title
+
+Output: Latex formated reference
+
+Based on scholar.py
 
 # Semantic Sentence Similarity
 
