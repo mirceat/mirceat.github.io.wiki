@@ -1,3 +1,5 @@
+# CSV
+
 # EPUB
 
 # Latex (.bib, .tex)
@@ -7,6 +9,8 @@
 # PDF
 
 # Text (.txt)
+
+# XML
 
 # YAML (.yml)
 
