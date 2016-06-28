@@ -24,6 +24,8 @@ ShareLatex
 
 SICK Corpus
 
+TED
+
 Trello
 
 Twitter
