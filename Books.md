@@ -32,6 +32,8 @@ Docker: Up & Running
 
 # NLProc
 
+Statistical and Semantic Similarity between English Sentences
+
 Text Analysis Pipelines: Towards Ad-Hoc Large-Scale Text Mining
 
 Context-Specific Consistencies in Information Extraction
