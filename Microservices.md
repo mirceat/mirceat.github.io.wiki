@@ -20,9 +20,9 @@ Redis
 
 # Referencer
 
-Input: Book or article title
+**Input:** Book or article title
 
-Output: Latex formated reference
+**Output:** Latex formated reference
 
 Based on scholar.py
 
@@ -52,10 +52,23 @@ hosted
 
 on-premise
 
-# Tika
+# Tika Language
 
-## Input: file name
-## Output: metainformation, text
+**Input:** file name
+
+**Output:** Language Code
+
+# Tika Meta
+
+**Input:** file name
+
+**Output:** metainformation
+
+# Tika Text
+
+**Input:** file name
+
+**Output:** text
 
 # Twitter
 
@@ -69,12 +82,12 @@ Allan Ritter NER
 
 # Wikipedia Article
 
-Input: Wikipedia Article Title
+**Input:** Wikipedia Article Title
 
-Output: Article content in markdown format
+**Output:** Article content in markdown format
 
 # Wikipedia Category
 
-Input: Category Title
+**Input:** Category Title
 
-Output: List of articles within category
+**Output:** List of articles within category
