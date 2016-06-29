@@ -22,7 +22,7 @@ Redis
 
 **Input:** Book or article title
 
-**Output:** Latex formated reference
+**Output:** Latex formatted reference
 
 Based on scholar.py
 
