@@ -68,3 +68,14 @@ Allan Ritter NER
 
 # Web Scrappers
 
+# Wikipedia Article
+
+Input: Wikipedia Article Title
+
+Output: Article content in markdown format
+
+# Wikipedia Category
+
+Input: Category Title
+
+Output: List of articles within category
