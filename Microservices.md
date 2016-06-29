@@ -1,8 +1,62 @@
+# Icon Monster
+
+Based on dnmonster from "Using Docker".
+
+**Input:** string representing an user name or an entity name
+
+**Output:** pixelated image
+
+# Referencer
+
+Based on scholar.py
+
+**Input:** Book or article title
+
+**Output:** Latex formatted reference
+
+# Tika 
+
+## Language
+
+**Input:** file name
+
+**Output:** Language Code
+
+## Meta
+
+**Input:** file name
+
+**Output:** metainformation
+
+## POLE
+
+## Text
+
+**Input:** file name
+
+**Output:** text
+
+# Wikipedia 
+
+Based on JWBF. Add write to Wikipedia microservice.
+
+## Article
+
+**Input:** Wikipedia Article Title
+
+**Output:** Article content in markdown format
+
+## Category
+
+**Input:** Category Title
+
+**Output:** List of articles within category
+
+
+
 # Atom Github Editor
 
 # CYC
-
-# Dnmonster
 
 # EMDROS
 
@@ -18,13 +72,6 @@ CouchDB
 
 Redis
 
-# Referencer
-
-**Input:** Book or article title
-
-**Output:** Latex formatted reference
-
-Based on scholar.py
 
 # Ruta
 
@@ -52,24 +99,6 @@ hosted
 
 on-premise
 
-# Tika Language
-
-**Input:** file name
-
-**Output:** Language Code
-
-# Tika Meta
-
-**Input:** file name
-
-**Output:** metainformation
-
-# Tika Text
-
-**Input:** file name
-
-**Output:** text
-
 # Twitter
 
 Twitter4J
@@ -80,14 +109,3 @@ Allan Ritter NER
 
 # Web Scrappers
 
-# Wikipedia Article
-
-**Input:** Wikipedia Article Title
-
-**Output:** Article content in markdown format
-
-# Wikipedia Category
-
-**Input:** Category Title
-
-**Output:** List of articles within category
