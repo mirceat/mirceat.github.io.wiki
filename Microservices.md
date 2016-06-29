@@ -61,24 +61,6 @@ Based on JWBF. Add write to Wikipedia microservice.
 
 # Ruta
 
-# Semantic Sentence Similarity
-
-Experiments with sentence level compositional semantics.
-
-SICK Corpus
-
-Word2Vec
-
-DeepLearning4J
-
-Stanford Dependency Parser
-
-Enju
-
-Hadamard
-
-DKPro
-
 # Twitter
 
 Twitter4J
