@@ -53,14 +53,12 @@ Based on JWBF. Add write to Wikipedia microservice.
 **Output:** List of articles within category
 
 
+# ToDo
 
-# Atom Github Editor
+# Editors
+## Atom Github Editor
 
-# CYC
-
-# EMDROS
-
-# *ive
+## *ive
 
 Jive
 
@@ -72,6 +70,17 @@ CouchDB
 
 Redis
 
+## ShareLatex
+
+hosted
+
+on-premise
+
+## TinyMCE
+
+# CYC
+
+# EMDROS
 
 # Ruta
 
@@ -92,12 +101,6 @@ Enju
 Hadamard
 
 DKPro
-
-# ShareLatex
-
-hosted
-
-on-premise
 
 # Twitter
 
