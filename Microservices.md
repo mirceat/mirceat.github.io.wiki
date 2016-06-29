@@ -55,29 +55,6 @@ Based on JWBF. Add write to Wikipedia microservice.
 
 # ToDo
 
-# Editors
-## Atom Github Editor
-
-## *ive
-
-Jive
-
-MongoDB
-
-MySQL
-
-CouchDB
-
-Redis
-
-## ShareLatex
-
-hosted
-
-on-premise
-
-## TinyMCE
-
 # CYC
 
 # EMDROS
