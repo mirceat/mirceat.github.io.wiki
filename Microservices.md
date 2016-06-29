@@ -54,9 +54,8 @@ on-premise
 
 # Tika
 
-Input: file name
-
-Output: metainformation, text
+## Input: file name
+## Output: metainformation, text
 
 # Twitter
 
