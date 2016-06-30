@@ -6,6 +6,13 @@ Based on dnmonster from "Using Docker".
 
 **Output:** pixelated image
 
+## References
+
+dnmonster
+
+https://github.com/docker-library/docs/tree/master/hello-world
+
+
 # Referencer
 
 Based on scholar.py https://github.com/ckreibich/scholar.py/blob/master/scholar.py
