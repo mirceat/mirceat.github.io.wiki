@@ -8,7 +8,7 @@ Based on dnmonster from "Using Docker".
 
 # Referencer
 
-Based on scholar.py
+Based on scholar.py https://github.com/ckreibich/scholar.py/blob/master/scholar.py
 
 **Input:** Book or article title
 
