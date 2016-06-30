@@ -12,15 +12,6 @@ dnmonster
 
 https://github.com/docker-library/docs/tree/master/hello-world
 
-
-# Referencer
-
-Based on scholar.py https://github.com/ckreibich/scholar.py/blob/master/scholar.py
-
-**Input:** Book or article title
-
-**Output:** Latex formatted reference
-
 # Tika 
 
 ## Language
