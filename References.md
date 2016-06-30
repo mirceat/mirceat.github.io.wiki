@@ -12,4 +12,8 @@ Semantic similarity
 
 Wang tile
 
+# YouTube
+
+Deep Natural Language Semantics - Raymond Mooney
+https://www.youtube.com/watch?v=GhBHRhIsQIE
 
