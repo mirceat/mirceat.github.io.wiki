@@ -1,3 +1,7 @@
+Distributed Representations of Words and Phrases and their Compositionality
+
+#
+
 A Reference Architecture for Real-Time Microservice API Consumption
 
 A Microservices Architecture for Collaborative Document Editing Enhanced with Face Recognition
