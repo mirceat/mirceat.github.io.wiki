@@ -18,6 +18,8 @@ Hashtags
  
 # Other
 
+Abstract
+
 Books
 
 Bookmark (Delicious)
